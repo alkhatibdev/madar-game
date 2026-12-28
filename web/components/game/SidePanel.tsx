@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TextButton } from "@/components/ui/Button";
+import { TextButton } from "@/components/ui/TextButton";
 import { Card } from "@/components/ui/Card";
-import { IconFlag } from "@/components/ui/icons";
+import { IconFlag } from "@/components/ui/icons/IconFlag";
 import { cx } from "@/lib/cx";
 import type { GameView } from "@/lib/game";
 import { ENTRANCE, resultDelay, rise, stagger } from "@/lib/motion";

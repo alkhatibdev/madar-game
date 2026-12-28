@@ -2,8 +2,8 @@
 
 import { useEffect, useEffectEvent, useId, useRef, type ReactNode } from "react";
 import { motion } from "framer-motion";
-import { IconButton } from "@/components/ui/Button";
-import { IconClose } from "@/components/ui/icons";
+import { IconButton } from "@/components/ui/IconButton";
+import { IconClose } from "@/components/ui/icons/IconClose";
 import { cx } from "@/lib/cx";
 import { copy } from "@/lib/copy";
 

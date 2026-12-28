@@ -1,9 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TextButton } from "@/components/ui/Button";
+import { TextButton } from "@/components/ui/TextButton";
 import { Card } from "@/components/ui/Card";
-import { IconBulb, IconChevronUp, IconFlag, IconSpinner } from "@/components/ui/icons";
+import { IconBulb } from "@/components/ui/icons/IconBulb";
+import { IconChevronUp } from "@/components/ui/icons/IconChevronUp";
+import { IconFlag } from "@/components/ui/icons/IconFlag";
+import { IconSpinner } from "@/components/ui/icons/IconSpinner";
 import { hintsLeftLabel } from "@/lib/arabic";
 import { cx } from "@/lib/cx";
 import { rise } from "@/lib/motion";

@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { Button, raisedClass } from "@/components/ui/Button";
-import { IconCalendar, IconShare } from "@/components/ui/icons";
+import { Button } from "@/components/ui/Button";
+import { raisedClass } from "@/lib/raised";
+import { IconCalendar } from "@/components/ui/icons/IconCalendar";
+import { IconShare } from "@/components/ui/icons/IconShare";
 import { useShare } from "@/hooks/useShare";
 import { cx } from "@/lib/cx";
 import { scoreOf, type GameView } from "@/lib/game";

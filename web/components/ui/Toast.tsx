@@ -3,7 +3,9 @@
 import { useEffect, type ReactNode } from "react";
 import { motion } from "framer-motion";
 import { cx } from "@/lib/cx";
-import { IconAlert, IconCheck, IconClose } from "./icons";
+import { IconAlert } from "./icons/IconAlert";
+import { IconCheck } from "./icons/IconCheck";
+import { IconClose } from "./icons/IconClose";
 import { copy } from "@/lib/copy";
 
 export type ToastType = "success" | "info" | "error" | "warning" | "default";

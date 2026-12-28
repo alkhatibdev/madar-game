@@ -1,8 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { IconButton, raisedClass } from "@/components/ui/Button";
-import { IconGitHub } from "@/components/ui/icons";
+import { IconButton } from "@/components/ui/IconButton";
+import { raisedClass } from "@/lib/raised";
+import { IconGitHub } from "@/components/ui/icons/IconGitHub";
 import { Logo } from "@/components/ui/Logo";
 import { TWEEN } from "@/lib/motion";
 import { SOURCE_URL } from "@/lib/site";

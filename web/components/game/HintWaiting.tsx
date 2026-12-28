@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { IconSpinner } from "@/components/ui/icons";
+import { IconSpinner } from "@/components/ui/icons/IconSpinner";
 import { useNow } from "@/hooks/useNow";
 import { describeHintWait } from "@/lib/hintWait";
 import { TWEEN } from "@/lib/motion";

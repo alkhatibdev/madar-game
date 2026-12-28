@@ -1,23 +1,10 @@
 import Link from "next/link";
-import { Button, raisedClass } from "@/components/ui/Button";
+import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { IconAlert } from "@/components/ui/icons";
-import { LogoMark } from "@/components/ui/Logo";
+import { IconAlert } from "@/components/ui/icons/IconAlert";
 import type { LoadError } from "@/lib/errors";
+import { raisedClass } from "@/lib/raised";
 import { copy } from "@/lib/copy";
-
-/** Shown while a challenge loads. */
-export function LoadingScreen() {
-  return (
-    <div
-      role="status"
-      className="flex h-dvh flex-col items-center justify-center gap-4 bg-sky-glow"
-    >
-      <LogoMark size={56} orbiting />
-      <p className="text-sm text-muted">{copy.status.loading}</p>
-    </div>
-  );
-}
 
 interface ErrorScreenProps {
   error: LoadError;

@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/Card";
-import { IconBulb } from "@/components/ui/icons";
+import { IconBulb } from "@/components/ui/icons/IconBulb";
 import type { WodHint } from "@/types/game";
 import { HintList } from "./HintList";
 import { HintRequest } from "./HintRequest";

@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { useAnimate, useReducedMotion } from "framer-motion";
-import { IconSpinner } from "@/components/ui/icons";
+import { IconSpinner } from "@/components/ui/icons/IconSpinner";
 import { TWEEN } from "@/lib/motion";
 import { copy } from "@/lib/copy";
 

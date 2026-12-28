@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { raisedClass } from "@/components/ui/Button";
-import { IconChevronLeft, IconClock } from "@/components/ui/icons";
+import { raisedClass } from "@/lib/raised";
+import { IconChevronLeft } from "@/components/ui/icons/IconChevronLeft";
+import { IconClock } from "@/components/ui/icons/IconClock";
 import { useNow } from "@/hooks/useNow";
 import { cx } from "@/lib/cx";
 import { formatCountdown, getTodayDate, msUntilNextChallenge } from "@/lib/utils";

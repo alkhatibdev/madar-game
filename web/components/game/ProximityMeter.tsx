@@ -1,19 +1,13 @@
 "use client";
 
-import { motion, useTransform, type MotionValue } from "framer-motion";
+import { motion } from "framer-motion";
 import { useTween } from "@/hooks/useTween";
 import { cx } from "@/lib/cx";
 import { pop } from "@/lib/motion";
-import {
-  SCALE_SEGMENTS,
-  formatScore,
-  getBand,
-  scalePosition,
-  segmentFill,
-  type BandId,
-  type ScaleSegment,
-} from "@/lib/proximity";
-import { BAND_BG, BAND_BORDER } from "./bandStyles";
+import { SCALE_SEGMENTS, formatScore, getBand } from "@/lib/proximity";
+import { BAND_BORDER } from "./bandStyles";
+import { ProximityMeterFill } from "./ProximityMeterFill";
+import { ProximityMeterMarker } from "./ProximityMeterMarker";
 import { copy } from "@/lib/copy";
 
 interface ProximityMeterProps {
@@ -67,7 +61,7 @@ export function ProximityMeter({ score, size = "md", className }: ProximityMeter
             md ? cx("h-2 border-[1.5px]", BAND_BORDER[segment.band.id]) : "h-1.5 bg-paper/12"
           )}
         >
-          <SegmentFill
+          <ProximityMeterFill
             segment={segment}
             score={shown}
             band={md || !band ? segment.band.id : band.id}
@@ -75,7 +69,7 @@ export function ProximityMeter({ score, size = "md", className }: ProximityMeter
         </span>
       ))}
 
-      {md && band && !found && <Marker score={shown} band={band.id} />}
+      {md && band && !found && <ProximityMeterMarker score={shown} band={band.id} />}
     </div>
   );
 
@@ -107,36 +101,5 @@ export function ProximityMeter({ score, size = "md", className }: ProximityMeter
         <span>{copy.bands.center}</span>
       </div>
     </div>
-  );
-}
-
-/** One cell's fill, following the score as it moves. */
-function SegmentFill({
-  segment,
-  score,
-  band,
-}: {
-  segment: ScaleSegment;
-  score: MotionValue<number>;
-  band: BandId;
-}) {
-  const width = useTransform(score, (s) => `${segmentFill(segment, s) * 100}%`);
-  return (
-    <motion.span className={cx("absolute inset-y-0 start-0", BAND_BG[band])} style={{ width }} />
-  );
-}
-
-/** The dot that rides along the scale at the score. */
-function Marker({ score, band }: { score: MotionValue<number>; band: BandId }) {
-  const right = useTransform(score, (s) => `${scalePosition(s) * 100}%`);
-  return (
-    <motion.span
-      aria-hidden="true"
-      className={cx(
-        "absolute top-1/2 size-3.5 translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-paper",
-        BAND_BG[band]
-      )}
-      style={{ right }}
-    />
   );
 }

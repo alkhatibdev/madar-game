@@ -1,4 +1,4 @@
-import { IconCalendar } from "@/components/ui/icons";
+import { IconCalendar } from "@/components/ui/icons/IconCalendar";
 import { daysLabel } from "@/lib/arabic";
 import { copy } from "@/lib/copy";
 

@@ -14,8 +14,9 @@ for improvement. The lists below are where help goes furthest.
 - **Screenshots.** The README shows a game in progress on a phone and on a
   desktop; a win screen would round it out.
 - **Tests.** The API has unit and integration suites. The web app tests its
-  logic in `web/lib`, but no components yet; component tests are the biggest
-  gap.
+  logic in `web/lib`, but only one component so far (the spinner, in
+  `web/components/ui/icons/IconSpinner.test.tsx`); component tests are the
+  biggest gap.
 - **Accessibility.** The interface was built for screen readers and keyboards:
   it has a spoken status line, a labelled proximity meter, a described map and
   focus-trapped sheets. It has not been tried with real assistive technology

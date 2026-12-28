@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { TextButton } from "@/components/ui/Button";
+import { TextButton } from "@/components/ui/TextButton";
 import { Card } from "@/components/ui/Card";
-import { IconChevronUp } from "@/components/ui/icons";
+import { IconChevronUp } from "@/components/ui/icons/IconChevronUp";
 import { attemptsLabel, hintsUsedLabel } from "@/lib/arabic";
 import { cx } from "@/lib/cx";
 import type { GameView } from "@/lib/game";

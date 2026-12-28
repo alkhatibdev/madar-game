@@ -2,7 +2,8 @@
 
 import { useGame } from "@/hooks/useGame";
 import { GameScreen } from "./GameScreen";
-import { ErrorScreen, LoadingScreen } from "./StatusScreens";
+import { ErrorScreen } from "./ErrorScreen";
+import { LoadingScreen } from "./LoadingScreen";
 
 /**
  * One day's challenge: loads it, then shows the game. Render it with
