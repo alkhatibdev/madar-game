@@ -27,7 +27,7 @@ numpy==2.2.6
 httpx==0.28.1
 
 # Rate limiting (requires Redis)
-redis==5.0.1
+redis==8.2.1
 
 # Error tracking (optional, enabled by setting SENTRY_DSN)
 sentry-sdk==2.43.0
